@@ -1,7 +1,10 @@
-// Add newest publications at the top. Image and document paths point to /public.
+// Grouped by year (newest first); array order is preserved within each year.
+// Use the publication year, or the initial posting year for preprints.
+// Image and document paths point to /public.
 export const PUBLICATIONS = [
   {
     tag: 'W.2',
+    year: 2026,
     firstAuthor: true,
     title: 'Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination',
     authors: [
@@ -20,6 +23,7 @@ export const PUBLICATIONS = [
   },
   {
     tag: 'W.1',
+    year: 2026,
     firstAuthor: true,
     title: 'Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics',
     authors: [
@@ -33,10 +37,15 @@ export const PUBLICATIONS = [
       'Tak Yeon Lee',
     ],
     venue: '1st Workshop on Interpreting Agent Behavior (IAB) @ NeurIPS 2026',
+    distinction: {
+      label: 'Oral · 8/124',
+      description: 'Selected for an oral presentation: 8 of 124 accepted main-track papers at the IAB Workshop, NeurIPS 2026.',
+    },
     links: [],
   },
   {
     tag: 'P.2',
+    year: 2026,
     firstAuthor: true,
     title: 'DioramaCraft: A Human-AI Workflow for Transforming Personal Photographs into Layered Paper Theater Dioramas',
     authors: ['Guhn Lee*', 'Heejin Kim*', 'Jiyoon Lee*', 'Donggun Lee*', 'Tak Yeon Lee'],
@@ -46,6 +55,7 @@ export const PUBLICATIONS = [
   },
   {
     tag: 'P.1',
+    year: 2026,
     firstAuthor: true,
     title: 'One Is Not Enough: How People Use Multiple AI Models in Everyday Life',
     authors: ['Seunghwa Pyo*', 'Donggun Lee*', 'Jungwoo Rhee*', 'Soobin Park', 'Youn-kyung Lim'],
@@ -59,6 +69,7 @@ export const PUBLICATIONS = [
   },
   {
     tag: 'C.2',
+    year: 2026,
     title: 'Evaluating Visual Prompts with Eye-Tracking Data for MLLM-Based Human Activity Recognition',
     authors: ['Jae Young Choi', 'Seon Gyeom Kim', 'Hyungjun Yoon', 'Taeckyung Lee', 'Donggun Lee', 'Jaeryung Chung', 'Jihyung Kil', 'Ryan Rossi', 'Sung-Ju Lee', 'Tak Yeon Lee'],
     venue: 'VisNotes @ PacificVis 2026',
@@ -70,6 +81,7 @@ export const PUBLICATIONS = [
   },
   {
     tag: 'J.4',
+    year: 2026,
     firstAuthor: true,
     title: 'Creating Text-Based AI Clones of Myself: Exploring Perceptions, Development Strategies, and Challenges',
     authors: ['Donggun Lee*', 'Suyoun Lee*', 'Hyunseung Lim', 'Hwajung Hong'],
@@ -83,6 +95,7 @@ export const PUBLICATIONS = [
   },
   {
     tag: 'J.3',
+    year: 2024,
     title: 'Understanding the Impact of Spatial Immersion in Web Data Stories',
     authors: ['SeonGyeom Kim', 'Juhyeong Park', 'Yutaek Song', 'Donggun Lee', 'Yubin Lee', 'Ryan Rossi', 'Jane Hoffswell', 'Eunyee Koh', 'Tak Yeon Lee'],
     venue: 'Preprint (Under Revision)',
@@ -94,6 +107,7 @@ export const PUBLICATIONS = [
   },
   {
     tag: 'J.2',
+    year: 2025,
     title: 'The Impact of a Meditation Camp on Emotional Regulation and Abstinence Intentions in Individuals with Gambling Addiction',
     authors: ['Sanghee Cho', 'Sangseong Kim', 'Donggun Lee', 'Junggi Hong', 'Eunmi Kim'],
     venue: 'Korean Journal of Meditation 2025, Vol. 15, No. 1, pp.105-117',
@@ -105,6 +119,7 @@ export const PUBLICATIONS = [
   },
   {
     tag: 'C.1',
+    year: 2022,
     firstAuthor: true,
     title: 'Pokemon Color Adjustments for Augmented Reality Contents',
     authors: ['Donggun Lee', 'Taesu Kim', 'Hyeon-Jeong Suk'],

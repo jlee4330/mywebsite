@@ -62,7 +62,9 @@ public/
 | 기본 블로그 글 | `src/data/blogPosts.json` |
 | 색상, 여백, 글꼴, 반응형 디자인 | `src/index.css` |
 
-목록 데이터는 위에서부터 화면에 표시됩니다. 새 뉴스, 논문, 프로젝트는 배열의 맨 위에 추가하면 됩니다.
+뉴스와 프로젝트는 배열 순서대로 표시됩니다. Publications는 각 항목의 `year`를 기준으로 최신 연도부터 자동으로 묶이며, 같은 연도 안에서는 배열 순서를 유지합니다. 새 논문에는 `year: 2026`처럼 발행 연도를 지정하세요. 프리프린트는 최초 공개 연도를 사용합니다.
+
+구두 발표 등 선정 내역은 논문에 `distinction: { label: 'Oral · 8/124', description: 'Selected for an oral presentation: 8 of 124 accepted main-track papers.' }`를 추가하면 배지로 표시됩니다. `description`은 마우스를 올렸을 때와 스크린 리더에서 확인할 수 있는 설명입니다.
 
 `NAV_ITEMS`에서 `visible: false`인 메뉴는 화면에서만 숨겨지고 해당 컴포넌트와 데이터는 유지됩니다. Publications의 `First Author` 탭에 논문을 포함하려면 해당 항목에 `firstAuthor: true`를 지정하세요. 공동 1저자도 여기에 포함할 수 있습니다.
 
