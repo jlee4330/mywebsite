@@ -14,7 +14,7 @@ export const SITE_CONFIG = {
     rightField: 'AI',
   },
   hero: {
-    image: '/website.png',
+    image: '/website2.png',
     imageAlt: 'A hand-drawn figure building a house from connected data blocks',
     caption: 'I view AI not simply as a tool, but as a design material to be examined, shaped, and negotiated through practice.',
   },
