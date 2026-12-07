@@ -19,7 +19,11 @@ export const PUBLICATIONS = [
       'Tak Yeon Lee',
     ],
     venue: 'NEmo Workshop @ NeurIPS 2026',
-    links: [],
+    links: [
+      { label: 'OpenReview', url: 'https://openreview.net/forum?id=h8ykpkojQt' },
+      { label: 'PDF', url: 'https://openreview.net/pdf?id=h8ykpkojQt' },
+      { label: 'Poster', url: '/nemo.pdf' },
+    ],
   },
   {
     tag: 'W.1',
@@ -41,7 +45,11 @@ export const PUBLICATIONS = [
       label: 'Oral · 8/124',
       description: 'Selected for an oral presentation: 8 of 124 accepted main-track papers at the IAB Workshop, NeurIPS 2026.',
     },
-    links: [],
+    links: [
+      { label: 'OpenReview', url: 'https://openreview.net/forum?id=k47c8eDKsd' },
+      { label: 'PDF', url: 'https://openreview.net/pdf?id=k47c8eDKsd' },
+      { label: 'Poster', url: '/iab.pdf' },
+    ],
   },
   {
     tag: 'P.2',
@@ -51,7 +59,11 @@ export const PUBLICATIONS = [
     authors: ['Guhn Lee*', 'Heejin Kim*', 'Jiyoon Lee*', 'Donggun Lee*', 'Tak Yeon Lee'],
     venue: 'Poster @ UIST 2026',
     teaser: '/dioramacraft.jpg',
-    links: [{ label: 'Video', url: 'https://www.youtube.com/watch?v=taP70ew_IzE' }],
+    links: [
+      { label: 'DOI', url: 'https://doi.org/10.1145/3830397.3841855' },
+      { label: 'Video', url: 'https://www.youtube.com/watch?v=taP70ew_IzE' },
+      { label: 'Poster', url: '/dioramacraft-poster.pdf' },
+    ],
   },
   {
     tag: 'P.1',

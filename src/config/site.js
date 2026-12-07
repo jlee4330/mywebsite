@@ -2,6 +2,11 @@
 // Files inside /public are referenced from the site root, e.g. /website.png.
 export const SITE_CONFIG = {
   owner: 'Donggun Lee',
+  attendance: {
+    visible: true,
+    event: 'NeurIPS 2026',
+    location: 'Sydney',
+  },
   brand: {
     firstName: 'Donggun',
     lastName: 'Lee',
@@ -32,7 +37,7 @@ export const NAV_ITEMS = [
   { id: 'publications', label: 'PUBLICATIONS' },
   // Keep the page implemented while temporarily hiding its navigation tab.
   { id: 'projects', label: 'PAST PROJECTS', visible: false },
-  { id: 'blog', label: 'BLOG' },
+  { id: 'blog', label: 'BLOG', visible: false },
 ];
 
 export const SOCIAL_LINKS = [

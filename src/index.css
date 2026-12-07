@@ -423,6 +423,51 @@ body.dark-mode .hero-image.hero-static-image {
   overflow: hidden;
 }
 
+.profile-photo {
+  position: relative;
+  width: 160px;
+}
+
+.profile-attendance {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) rotate(-4deg);
+  width: 148px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--bg);
+  box-shadow: 0 2px 6px rgb(0 0 0 / 4%);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.profile-attendance-location {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.profile-attendance-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22a06b;
+  flex-shrink: 0;
+}
+
+.profile-attendance strong {
+  display: block;
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
 .profile-pic {
   width: 100%;
   height: 100%;

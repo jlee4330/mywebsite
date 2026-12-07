@@ -1,6 +1,12 @@
 // Add newest updates at the top of this list.
 export const NEWS_ITEMS = [
   {
+    date: '2026.12',
+    content: (
+      <>Selected for a <strong>KRW 20 million (approx. US$15,000) research grant</strong> from the <a href="https://www.taejaefoundation.org/en" target="_blank" rel="noopener noreferrer">Taejae Research Foundation</a>.</>
+    ),
+  },
+  {
     date: '2026.10',
     content: (
       <>
