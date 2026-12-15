@@ -4,8 +4,8 @@ export const SITE_CONFIG = {
   owner: 'Donggun Lee',
   attendance: {
     visible: true,
-    event: 'NeurIPS 2026',
-    location: 'Sydney',
+    location: 'Daejeon',
+    country: 'South Korea',
   },
   brand: {
     firstName: 'Donggun',

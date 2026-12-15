@@ -3,6 +3,14 @@ export const NEWS_ITEMS = [
   {
     date: '2026.12',
     content: (
+      <>
+        🏆 Our paper, <a href="https://openreview.net/forum?id=h8ykpkojQt" target="_blank" rel="noopener noreferrer">“Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination,”</a> won the <strong>Best Poster Award</strong> at the NEmo Workshop at NeurIPS 2026!
+      </>
+    ),
+  },
+  {
+    date: '2026.12',
+    content: (
       <>Selected for a <strong>KRW 20 million (approx. US$15,000) research grant</strong> from the <a href="https://www.taejaefoundation.org/en" target="_blank" rel="noopener noreferrer">Taejae Research Foundation</a>.</>
     ),
   },

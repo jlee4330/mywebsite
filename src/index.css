@@ -719,10 +719,11 @@ body.dark-mode .hero-image.hero-static-image {
 .pub-entry-distinction {
   display: inline-flex;
   padding: 2px 9px;
-  border: 1px solid currentColor;
+  border: 1px solid color-mix(in srgb, var(--border-color) 75%, var(--text-secondary));
   border-radius: 999px;
-  color: var(--accent-color);
-  font-size: 11px;
+  background-color: var(--badge-bg);
+  color: var(--text-primary);
+  font-size: 12px;
   font-weight: 600;
   line-height: 1.5;
   white-space: nowrap;

@@ -19,6 +19,10 @@ export const PUBLICATIONS = [
       'Tak Yeon Lee',
     ],
     venue: 'NEmo Workshop @ NeurIPS 2026',
+    distinction: {
+      label: '🏆 Best Poster Award',
+      description: 'Best Poster Award at the NEmo Workshop, NeurIPS 2026.',
+    },
     links: [
       { label: 'OpenReview', url: 'https://openreview.net/forum?id=h8ykpkojQt' },
       { label: 'PDF', url: 'https://openreview.net/pdf?id=h8ykpkojQt' },
@@ -42,8 +46,8 @@ export const PUBLICATIONS = [
     ],
     venue: '1st Workshop on Interpreting Agent Behavior (IAB) @ NeurIPS 2026',
     distinction: {
-      label: 'Oral · 8/124',
-      description: 'Selected for an oral presentation: 8 of 124 accepted main-track papers at the IAB Workshop, NeurIPS 2026.',
+      label: '🎤 Oral · 8/229',
+      description: 'One of 8 papers selected for an oral presentation out of 229 at the IAB Workshop, NeurIPS 2026.',
     },
     links: [
       { label: 'OpenReview', url: 'https://openreview.net/forum?id=k47c8eDKsd' },
@@ -136,6 +140,10 @@ export const PUBLICATIONS = [
     title: 'Pokemon Color Adjustments for Augmented Reality Contents',
     authors: ['Donggun Lee', 'Taesu Kim', 'Hyeon-Jeong Suk'],
     venue: "Electronic Imaging (IS&T International Symposium on Electronic Imaging 2022)",
+    distinction: {
+      label: '🏆 Presenter Award',
+      description: 'Presenter Award at Electronic Imaging 2022.',
+    },
     teaser: '/EI2022.png',
     links: [
       { label: 'DOI', url: 'https://doi.org/10.2352/EI.2022.34.15.COLOR-377' },

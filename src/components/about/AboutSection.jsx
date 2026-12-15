@@ -19,12 +19,12 @@ export default function AboutSection() {
               <img src={profile.image} alt={profile.imageAlt} className="profile-pic" />
             </div>
             {attendance.visible && (
-              <div className="profile-attendance" aria-label={`Currently attending ${attendance.event} in ${attendance.location}`}>
+              <div className="profile-attendance">
                 <span className="profile-attendance-location">
                   <span className="profile-attendance-dot" aria-hidden="true" />
                   Now in {attendance.location}
                 </span>
-                <strong>{attendance.event}</strong>
+                <strong>{attendance.country}</strong>
               </div>
             )}
           </div>
