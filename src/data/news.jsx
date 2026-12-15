@@ -11,6 +11,14 @@ export const NEWS_ITEMS = [
   {
     date: '2026.12',
     content: (
+      <>
+        🎤 Our paper <a href="https://openreview.net/forum?id=k47c8eDKsd" target="_blank" rel="noopener noreferrer">“Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics”</a> was one of <strong>8 of 229 papers selected for an oral presentation</strong> at the Workshop on Interpreting Agent Behavior (IAB) at NeurIPS 2026.
+      </>
+    ),
+  },
+  {
+    date: '2026.12',
+    content: (
       <>Selected for a <strong>KRW 20 million (approx. US$15,000) research grant</strong> from the <a href="https://www.taejaefoundation.org/en" target="_blank" rel="noopener noreferrer">Taejae Research Foundation</a>.</>
     ),
   },
