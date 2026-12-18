@@ -3,6 +3,12 @@ export const NEWS_ITEMS = [
   {
     date: '2026.12',
     content: (
+      <>Our paper “What Should an AI Disclosure Label Tell Viewers? Expectations and Design Considerations for AI-Generated Short-Form Videos” was accepted to <strong>CHI 2027</strong>!</>
+    ),
+  },
+  {
+    date: '2026.12',
+    content: (
       <>
         🏆 Our paper, <a href="https://openreview.net/forum?id=h8ykpkojQt" target="_blank" rel="noopener noreferrer">“Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination,”</a> won the <strong>Best Poster Award</strong> at the NEmo Workshop at NeurIPS 2026!
       </>
@@ -12,7 +18,7 @@ export const NEWS_ITEMS = [
     date: '2026.12',
     content: (
       <>
-        🎤 Our paper <a href="https://openreview.net/forum?id=k47c8eDKsd" target="_blank" rel="noopener noreferrer">“Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics”</a> was one of <strong>8 of 229 papers selected for an oral presentation</strong> at the Workshop on Interpreting Agent Behavior (IAB) at NeurIPS 2026.
+        🎤 Our paper <a href="https://openreview.net/forum?id=k47c8eDKsd" target="_blank" rel="noopener noreferrer">“Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics”</a> was one of <strong>8 of 128 papers selected for an oral presentation</strong> at the Workshop on Interpreting Agent Behavior (IAB) at NeurIPS 2026.
       </>
     ),
   },

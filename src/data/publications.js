@@ -3,6 +3,14 @@
 // Image and document paths point to /public.
 export const PUBLICATIONS = [
   {
+    tag: 'C.3',
+    year: 2027,
+    title: 'What Should an AI Disclosure Label Tell Viewers? Expectations and Design Considerations for AI-Generated Short-Form Videos',
+    authors: ['Suyoun Lee', 'Heesung Kwon', 'Jun Seong Kim', 'Donggun Lee', 'Sangsu Lee'],
+    venue: 'CHI 2027 · Papers',
+    links: [],
+  },
+  {
     tag: 'W.2',
     year: 2026,
     firstAuthor: true,
@@ -18,10 +26,10 @@ export const PUBLICATIONS = [
       'Juho Kim',
       'Tak Yeon Lee',
     ],
-    venue: 'NEmo Workshop @ NeurIPS 2026',
+    venue: 'NeurIPS 2026 · NEmo Workshop',
     distinction: {
       label: '🏆 Best Poster Award',
-      description: 'Best Poster Award at the NEmo Workshop, NeurIPS 2026.',
+      description: 'Best Poster Award at the NeurIPS 2026 NEmo Workshop.',
     },
     links: [
       { label: 'OpenReview', url: 'https://openreview.net/forum?id=h8ykpkojQt' },
@@ -44,10 +52,10 @@ export const PUBLICATIONS = [
       'Juho Kim',
       'Tak Yeon Lee',
     ],
-    venue: '1st Workshop on Interpreting Agent Behavior (IAB) @ NeurIPS 2026',
+    venue: 'NeurIPS 2026 · 1st Workshop on Interpreting Agent Behavior (IAB)',
     distinction: {
-      label: '🎤 Oral · 8/229',
-      description: 'One of 8 papers selected for an oral presentation out of 229 at the IAB Workshop, NeurIPS 2026.',
+      label: '🎤 Oral · 8/128',
+      description: 'One of 8 papers selected for an oral presentation out of 128 at the NeurIPS 2026 IAB Workshop.',
     },
     links: [
       { label: 'OpenReview', url: 'https://openreview.net/forum?id=k47c8eDKsd' },
@@ -61,7 +69,7 @@ export const PUBLICATIONS = [
     firstAuthor: true,
     title: 'DioramaCraft: A Human-AI Workflow for Transforming Personal Photographs into Layered Paper Theater Dioramas',
     authors: ['Guhn Lee*', 'Heejin Kim*', 'Jiyoon Lee*', 'Donggun Lee*', 'Tak Yeon Lee'],
-    venue: 'Poster @ UIST 2026',
+    venue: 'UIST 2026 · Poster',
     teaser: '/dioramacraft.jpg',
     links: [
       { label: 'DOI', url: 'https://doi.org/10.1145/3830397.3841855' },
@@ -75,7 +83,7 @@ export const PUBLICATIONS = [
     firstAuthor: true,
     title: 'One Is Not Enough: How People Use Multiple AI Models in Everyday Life',
     authors: ['Seunghwa Pyo*', 'Donggun Lee*', 'Jungwoo Rhee*', 'Soobin Park', 'Youn-kyung Lim'],
-    venue: 'Poster @ CHI 2026',
+    venue: 'CHI 2026 · Poster',
     teaser: '/chiposter26.png',
     links: [
       { label: 'DOI', url: 'https://doi.org/10.1145/3772363.3798682' },
@@ -88,7 +96,7 @@ export const PUBLICATIONS = [
     year: 2026,
     title: 'Evaluating Visual Prompts with Eye-Tracking Data for MLLM-Based Human Activity Recognition',
     authors: ['Jae Young Choi', 'Seon Gyeom Kim', 'Hyungjun Yoon', 'Taeckyung Lee', 'Donggun Lee', 'Jaeryung Chung', 'Jihyung Kil', 'Ryan Rossi', 'Sung-Ju Lee', 'Tak Yeon Lee'],
-    venue: 'VisNotes @ PacificVis 2026',
+    venue: 'PacificVis 2026 · VisNotes',
     teaser: '/pacificvis26.png',
     links: [
       { label: 'DOI', url: 'https://doi.org/10.48550/arXiv.2604.09585' },
